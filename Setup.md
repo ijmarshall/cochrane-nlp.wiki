@@ -17,7 +17,6 @@ BJKKC7JOUMIOAM2DDPFONA7BQOSHFPMAZ
 3. Clone the cochranenlp repo, and switch to dev branch:
 
 git clone git@github.com:ijmarshall/cochrane-nlp.git cochranenlp
-# note hyphens don't work in python modules
 cd cochranenlp
 git checkout dev
 
