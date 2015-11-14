@@ -25,7 +25,7 @@
 `# for agreement.py; the actual annotation files`  
 `BASE_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/cochranenlp/data/`  
 
-7. For a quick sniff test, try viewing an abstract linked from the Cochrane DB:
+7. For a quick sniff test, try viewing an abstract linked from the Cochrane DB: 
 `python `  
 `from cochranenlp.readers import biviewer`  
 `b = biviewer.BiViewer()`  
