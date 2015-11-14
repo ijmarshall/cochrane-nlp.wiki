@@ -1,4 +1,4 @@
-1. Download BitTorrent Sync
+1. Download [BitTorrent Sync](https://www.getsync.com)
 2. Manually add these directories:
    * CDSR:   ***REMOVED***
    * Linked PDFs to CDSR:   ***REMOVED***
@@ -12,3 +12,17 @@
 
 4. Add the directory containing cochranenlp to your python path by adding line like the following to .profile or .bash_profile file:  
     `export PYTHONPATH="/Users/iain/Code/pymod:$PYTHONPATH"`
+
+5. Install config parser:  
+    `pip install configparser`
+
+6. Create and customize the CNLP.INI file in the `cochranenlp` directory: 
+`[Paths]`
+`COCHRANE_REVIEWS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CDSR/2013/`
+`PUBMED_ABSTRACTS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPubMedAbstracts/`
+`CLINICAL_TRIALS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CTGovTrials/`
+`PDF_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPDFs/`
+`# for agreement.py; the actual annotation files`
+`BASE_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/cochranenlp/data/`
+
+7. For a quick sniff test, try viewing a 
