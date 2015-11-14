@@ -1,9 +1,9 @@
 1. Download [BitTorrent Sync](https://www.getsync.com)
-2. Manually add these directories:
-   * CDSR:   BIF4T3JK4VHVQ3HLEGX2QH62UEVBH7ALL
-   * Linked PDFs to CDSR:   BRMCR6M5LRYKKDB4XYMRSCZM3FYNZJXUG
-   * Linked Pubmed abstracts to CDSR:   BOFDIS5DG3UEQRZYHZOPBQVRX6Y3KCGVS
-   * ClinicalTrials.gov drug trials:   BJKKC7JOUMIOAM2DDPFONA7BQOSHFPMAZ
+2. Manually add these directories (get details from Iain):
+   * CDSR:   
+   * Linked PDFs to CDSR:   
+   * Linked Pubmed abstracts to CDSR:   
+   * ClinicalTrials.gov drug trials:   
 
 3. Clone the cochranenlp repo, and switch to dev branch:  
      `git clone git@github.com:ijmarshall/cochrane-nlp.git cochranenlp`  
