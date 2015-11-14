@@ -16,7 +16,7 @@
 5. Install config parser:  
     `pip install configparser`
 
-6. Create and customize the CNLP.INI file in the `cochranenlp` directory: 
+6. Create and customize the CNLP.INI file in the `cochranenlp` directory:  
 `[Paths]`
 `COCHRANE_REVIEWS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CDSR/2013/`  
 `PUBMED_ABSTRACTS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPubMedAbstracts/`  
