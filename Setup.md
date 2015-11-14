@@ -11,7 +11,7 @@
      `git checkout -b dev origin/dev`  
 
 4. Add the directory containing cochranenlp to your python path by adding line like the following to .profile or .bash_profile file:  
-    `export PYTHONPATH="/Users/iain/Code/pymod:$PYTHONPATH"`
+    `export PYTHONPATH="/Users/elisa/Documents/CompLing/evidenceBasedMedicine/cochranenlp:$PYTHONPATH"`
 
 5. Install config parser:  
     `pip install configparser`
