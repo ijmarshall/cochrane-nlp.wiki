@@ -18,11 +18,11 @@
 
 6. Create and customize the CNLP.INI file in the `cochranenlp` directory: 
 `[Paths]`
-`COCHRANE_REVIEWS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CDSR/2013/`
-`PUBMED_ABSTRACTS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPubMedAbstracts/`
-`CLINICAL_TRIALS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CTGovTrials/`
-`PDF_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPDFs/`
-`# for agreement.py; the actual annotation files`
-`BASE_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/cochranenlp/data/`
+`COCHRANE_REVIEWS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CDSR/2013/`  
+`PUBMED_ABSTRACTS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPubMedAbstracts/`  
+`CLINICAL_TRIALS_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/CTGovTrials/`  
+`PDF_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/LinkedPDFs/`  
+`# for agreement.py; the actual annotation files`  
+`BASE_PATH = /Users/elisa/Documents/CompLing/evidenceBasedMedicine/cochranenlp/data/`  
 
 7. For a quick sniff test, try viewing a 
